@@ -1,0 +1,42 @@
+/* Styling for the contact container */
+.contact-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f9f9f9; /* Light background */
+    padding: 20px;
+    box-sizing: border-box;
+    text-align: center;
+  }
+  
+  /* Styling for the contact image */
+  .contact-img {
+    width: 80%;
+    max-width: 500px; /* Ensure the image doesn't get too large */
+    height: auto;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    object-fit: cover;
+  }
+  
+  /* Styling for the heading */
+  .contact-heading {
+    font-size: 2rem;
+    font-weight: 600;
+    color: #333;
+  }
+    
+  /* Mobile responsiveness */
+  @media (max-width: 768px) {
+    .contact-img {
+      width: 90%;
+      max-width: 400px;
+    }
+  
+    .contact-heading {
+      font-size: 1.5rem;
+    }
+  }
+  

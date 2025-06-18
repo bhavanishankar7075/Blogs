@@ -1,0 +1,91 @@
+/* Styling for the link wrapper around each blog item */
+.item-link {
+    text-decoration: none;
+    color: inherit;
+  }
+  
+  /* Styling for each item container */
+  .item-container {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    margin: 20px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+  }
+  
+  /* Hover effect for the item container */
+  .item-container:hover {
+    transform: translateY(-5px);
+  }
+  
+  /* Styling for the image of each blog */
+  .item-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  /* Styling for the info section of each item */
+  .item-info {
+    padding: 15px;
+  }
+  
+  /* Styling for the topic of each blog item */
+  .item-topic {
+    font-size: 0.9rem;
+    color: #888;
+    margin: 0;
+  }
+  
+  /* Styling for the title of each blog item */
+  .item-title {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #333;
+    margin-top: 8px;
+  }
+  
+  /* Styling for the author info section */
+  .author-info {
+    display: flex;
+    align-items: center;
+    margin-top: 12px;
+  }
+  
+  /* Styling for the avatar image */
+  .avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 10px;
+  }
+  
+  /* Styling for the author's name */
+  .author-name {
+    font-size: 1rem;
+    color: #555;
+  }
+  
+  /* Responsive adjustments */
+  @media (max-width: 768px) {
+    .item-container {
+      margin: 10px;
+    }
+  
+    .item-image {
+      height: 150px;
+    }
+  
+    .item-title {
+      font-size: 1rem;
+    }
+  
+    .item-topic {
+      font-size: 0.8rem;
+    }
+  }
+  

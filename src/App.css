@@ -1,0 +1,61 @@
+/* .list-container li{
+  margin-bottom: 15px;
+}
+ */
+
+ /* App.css */
+
+/* Style for the overall app container */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f4f4f4; /* Light background color */
+  font-family: 'Arial', sans-serif;
+  text-align: center;
+}
+
+/* Style for the toggle button */
+.toggle-button {
+  background-color: #61dafb; /* Light blue color */
+  color: white;
+  font-size: 1.2rem;
+  font-weight: bold;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+  margin-bottom: 20px; /* Add space below the button */
+}
+
+.toggle-button:hover {
+  background-color: #21a1f1; /* Slightly darker blue on hover */
+  transform: scale(1.05); /* Slight scaling effect on hover */
+}
+
+.toggle-button:focus {
+  outline: none;
+}
+
+/* Optional: Add some space for the clock component */
+.clock-container {
+  margin-top: 20px; /* Adds margin to the top of the clock */
+}
+.home-container {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.home-container h1 {
+  font-size: 3rem;
+  color: #333;
+}
+
+.home-container p {
+  font-size: 1.5rem;
+  color: #555;
+}
+
